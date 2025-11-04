@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server built with mcp-framework.
 
+<a href="https://glama.ai/mcp/servers/@Ijongwon/mcp-practice">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Ijongwon/mcp-practice/badge" alt="Practice MCP server" />
+</a>
+
 ## Quick Start
 
 ```bash
